@@ -1,5 +1,4 @@
-# Parametric Curve Fitting — Flam R&D/AI Assignment
-
+# Assignment for Research and Development / AI 
 ## Problem
 Find the unknown parameters `θ`, `M`, `X` of the parametric curve:
 
@@ -78,14 +77,7 @@ The fitted curve overlaps the measured data almost perfectly (see
 - `xy_data.csv` — given data.
 - `fit_result.png` — overlay plot of fitted curve vs. measured data.
 
-## Desmos
-Equation plotted at: `<PASTE YOUR SAVED DESMOS LINK HERE>`
-
 ```
-(t*cos(0.5236)-e^{0.03|t|}·sin(0.3t)sin(0.5236)+55, 42+t*sin(0.5236)+e^{0.03|t|}·sin(0.3t)cos(0.5236))
-```
-with domain `6 ≤ t ≤ 60`.
-
 ## How to run
 ```bash
 pip install numpy pandas matplotlib scipy
